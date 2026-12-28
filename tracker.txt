@@ -1,0 +1,2 @@
+- How to move the branches to be into one branches
+- Currently, we have two remote branches in GitHub, each of it has their repository in github. How do I merge them into one branch under the nae Odoo Development?
